@@ -1,18 +1,61 @@
-## Getting Started
+# Car Management System
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+**University:** University of National and World Economy (UNWE)  
+**Student:** Tolga Izet  
+**Faculty Number:** 24180265  
+**Group:** 199  
+**Email:** tizet_24180265@unwe.bg
 
-## Folder Structure
+## Project Description
 
-The workspace contains two folders by default, where:
+Car Management System is a desktop application developed using Java Swing and Microsoft SQL Server.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+The application allows users to:
+- View all cars stored in the database.
+- Add new cars.
+- Update existing car information.
+- Delete cars.
+- Search cars by brand or model.
+- View vehicle statistics, including total vehicles and average price.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Technologies Used
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+- Java 21
+- Java Swing
+- Microsoft SQL Server Express
+- JDBC (Microsoft SQL Server Driver)
+- Visual Studio Code
 
-## Dependency Management
+## Project Structure
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- `src/` – Java source code.
+- `lib/` – JDBC driver and SQL Server authentication library.
+- `bin/` – Compiled Java classes.
+- `.vscode/` – Visual Studio Code configuration.
+
+## Database Configuration
+
+The application uses a SQL Server database named `CarManagementDB`.
+
+The connection is configured for a local SQL Server Express instance named `SQLEXPRESS`, using Windows Authentication.
+
+The database and `Cars` table must be created in SQL Server before running the application.
+
+## How to Run
+
+1. Install Java JDK 21.
+2. Install Microsoft SQL Server Express.
+3. Create the `CarManagementDB` database and the required `Cars` table using `database.sql`.
+4. Ensure the JDBC driver is available in the `lib` folder.
+5. Open the project folder in Visual Studio Code.
+6. Run the `App` class.
+
+## Main Application
+
+Main application entry point: `App.java` (class `App`).
+
+## Author
+
+Tolga Izet  
+UNWE – Group 199  
+Faculty Number: 24180265
