@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Car Management System",
+            "request": "launch",
+            "mainClass": "App",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "-Djava.library.path=${workspaceFolder}/lib",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mssql-jdbc-13.6.3.jre11.jar"
+            ]
+        }
+    ]
+}
